@@ -1,0 +1,3 @@
+[workspace]
+  members = ["databridge_core"]
+  build-members = ["databridge_core"]
